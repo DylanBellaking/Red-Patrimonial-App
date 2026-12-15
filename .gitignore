@@ -1,0 +1,10 @@
+.idea/
+.kotlin/
+.env
+.env.*
+*.keystore
+*.jks
+*.apk
+*.aab
+local.properties
+keystore.properties
